@@ -1,25 +1,24 @@
 # sovergarden-dev
 
-Practical tools for Windows, browser workflows, self-hosted AI, and 3D interfaces.
+Practical tools for AI agent operations, Hermes Agent plugins, Windows utilities, and browser workflows.
 
 ## Start here
 
 | Project | What it does | Try or explore |
 | --- | --- | --- |
-| [Syrin clean](https://github.com/sovergarden-dev/syrin-clean) | Windows audit, cleanup planning, and bilingual offline reports. Currently a preview with explicit qualification limits. | [Web app](https://sovergarden-dev.github.io/syrin-clean/) · [Synthetic report demo](https://sovergarden-dev.github.io/syrin-clean/report-demo.html) |
-| [Syrin Next](https://github.com/sovergarden-dev/syrin-next) | Chrome extension for Facebook Reels playback and content controls. | [Installation and checks](https://github.com/sovergarden-dev/syrin-next#readme) |
-| [Home 3D](https://github.com/sovergarden-dev/home-3d) | A Three.js neighborhood model with plan views and atmosphere presets. Physical measurements remain subject to real-world verification. | [Source and project boundaries](https://github.com/sovergarden-dev/home-3d#readme) |
+| [OpenViking Cockpit](https://github.com/sovergarden-dev/openviking-cockpit) | Real-time operations dashboard (Rust/Tauri V2 + Python) for OpenViking routing, failover, read-only VikingFS browsing, and provider behavioral safety auditing (Taxonomy V3.1). | [README](https://github.com/sovergarden-dev/openviking-cockpit#readme) · [Releases](https://github.com/sovergarden-dev/openviking-cockpit/releases) |
+| [Codex Multi-Account](https://github.com/sovergarden-dev/codex-multi-account) | Unified Hermes Agent and Desktop plugin for multi-account ChatGPT / OpenAI Codex OAuth pools, quota monitoring, JSON import, and per-account virtual providers. | [README](https://github.com/sovergarden-dev/codex-multi-account#readme) · [Releases](https://github.com/sovergarden-dev/codex-multi-account/releases) |
+| [True MoA](https://github.com/sovergarden-dev/trueMoA) | Strict fail-closed Mixture of Agents (MoA) reliability plugin for Hermes Agent, with Strategic Advisor mode and opt-in release checkpoints. | [README](https://github.com/sovergarden-dev/trueMoA#readme) · [Tiếng Việt](https://github.com/sovergarden-dev/trueMoA/blob/main/README.vi.md) · [Releases](https://github.com/sovergarden-dev/trueMoA/releases) |
 
 ## More projects
 
-- [Syrin Pool](https://github.com/sovergarden-dev/syrin-pool): a self-hosted AI provider gateway with an OpenAI-compatible client API.
-- [CryptoScroll](https://github.com/sovergarden-dev/cryptoscroll): browser-encrypted Markdown notes with private links, QR codes, and expiry options.
-- [OpenViking Cockpit](https://github.com/sovergarden-dev/openviking-cockpit): an operations dashboard for routing, failover, and provider behavior.
-- [Syrin Chat](https://github.com/sovergarden-dev/syrin-chat): a desktop AI chat copilot with OCR and human approval controls.
-- [Việt hóa skills](https://github.com/sovergarden-dev/viet-hoa-skills): tools for source-faithful Vietnamese game localization.
+- [Việt hóa skills](https://github.com/sovergarden-dev/viet-hoa-skills): source-faithful Vietnamese game localization skill suite for Hermes Agent.
+- [Syrin Next](https://github.com/sovergarden-dev/syrin-next): Chrome extension that auto-advances short videos when a clip ends on Facebook Reels, Instagram Reels, TikTok, YouTube Shorts, and X.
+- [Syrin clean](https://github.com/sovergarden-dev/syrin-clean): bilingual Windows audit, cleanup planning, and offline HTML report toolkit for AI agents (preview; [Web app](https://sovergarden-dev.github.io/syrin-clean/) · [Synthetic report demo](https://sovergarden-dev.github.io/syrin-clean/report-demo.html)).
+- [Syrin Chat](https://github.com/sovergarden-dev/syrin-chat): consent-first desktop AI chat copilot for Windows with human approval controls (P0 foundation in progress; reviewed suggestions from approved/replayed data only).
 
 ## Tiếng Việt
 
-Các dự án tập trung vào tiện ích Windows, quy trình trình duyệt, cổng AI tự host và giao diện 3D. Bắt đầu với [Syrin clean](https://github.com/sovergarden-dev/syrin-clean): có tài liệu Việt/Anh và báo cáo mẫu dùng dữ liệu giả để xem thử trước khi cài. Bản preview và các giới hạn kiểm chứng được ghi rõ trong từng repo.
+Các dự án tập trung vào công cụ vận hành AI agent, plugin cho Hermes Agent, tiện ích Windows và quy trình trình duyệt. Ba dự án trọng tâm gồm [OpenViking Cockpit](https://github.com/sovergarden-dev/openviking-cockpit) (bảng điều khiển định tuyến, failover và kiểm định an toàn nhà cung cấp OpenViking), [Codex Multi-Account](https://github.com/sovergarden-dev/codex-multi-account) (quản lý nhiều tài khoản OAuth ChatGPT / OpenAI Codex và hạn mức trên Hermes Agent & Desktop) và [True MoA](https://github.com/sovergarden-dev/trueMoA) (cổng fail-closed cho Mixture of Agents trong Hermes Agent). Các dự án khác gồm [Việt hóa skills](https://github.com/sovergarden-dev/viet-hoa-skills), [Syrin Next](https://github.com/sovergarden-dev/syrin-next), [Syrin clean](https://github.com/sovergarden-dev/syrin-clean) và [Syrin Chat](https://github.com/sovergarden-dev/syrin-chat); phạm vi và giới hạn kiểm chứng của từng dự án được ghi rõ trong từng repo.
 
 For questions, reproducible bugs, or contributions, use the relevant repository. Please remove tokens, private links, personal paths, and account data from public reports.
